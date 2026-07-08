@@ -22,33 +22,21 @@ const navItems = [
 ];
 
 const demos = [
-  { id: "midnight-pressure", title: "Midnight Pressure", artist: "Nova Vale", genre: "Alt Pop", bpm: 118, date: "Jul 08, 2026", assigned: "Mara Stone", status: "New", ratings: [4, 5, 5, 4] },
-  { id: "silver-static", title: "Silver Static", artist: "Saint Vanta", genre: "Electronic R&B", bpm: 96, date: "Jul 07, 2026", assigned: "Keon Ellis", status: "Listening", ratings: [5, 4, 4, 5] },
-  { id: "velvet-echo", title: "Velvet Echo", artist: "Iris North", genre: "Dark Pop", bpm: 124, date: "Jul 06, 2026", assigned: "Lena Cross", status: "Under Review", ratings: [4, 4, 5, 5] },
-  { id: "chrome-prayer", title: "Chrome Prayer", artist: "Orion Lux", genre: "Hyperpop", bpm: 152, date: "Jul 05, 2026", assigned: "Mara Stone", status: "Accepted", ratings: [5, 5, 4, 5] },
-  { id: "low-lit", title: "Low Lit", artist: "Maison Grey", genre: "Indie Soul", bpm: 82, date: "Jul 04, 2026", assigned: "Dante Vale", status: "Rejected", ratings: [3, 3, 2, 3] },
-  { id: "black-car", title: "Black Car Theory", artist: "Kairo Nine", genre: "Rap", bpm: 144, date: "Jul 03, 2026", assigned: "Lena Cross", status: "New", ratings: [4, 3, 5, 4] }
+  {
 ];
 
 const artists = [
-  { name: "Nova Vale", genre: "Alt Pop", releases: "2 singles planned", contract: "Term sheet drafted", notes: "Sharp visual identity, strong chorus writing.", social: ["IG", "TikTok", "Spotify"] },
-  { name: "Saint Vanta", genre: "Electronic R&B", releases: "EP in A&R", contract: "Negotiation", notes: "Excellent vocal tone. Needs producer pairing.", social: ["IG", "YouTube", "DSP"] },
-  { name: "Orion Lux", genre: "Hyperpop", releases: "Debut campaign", contract: "Signed", notes: "High velocity fan base and strong short-form metrics.", social: ["TikTok", "Discord", "Spotify"] }
+  
 ];
 
 const team = [
-  { name: "Mara Stone", role: "Head of A&R", demos: 38, signed: 5, avg: "91%" },
-  { name: "Keon Ellis", role: "Senior A&R", demos: 27, signed: 3, avg: "86%" },
-  { name: "Lena Cross", role: "Scout Lead", demos: 31, signed: 4, avg: "88%" },
-  { name: "Dante Vale", role: "Creative Strategy", demos: 19, signed: 2, avg: "82%" }
+  { name: "Nevora", role: "Owner", demos: 0, signed: 0, avg: "0%" },
+  { name: "Lonoze", role: "Owner", demos: 0, signed: 0, avg: "0%" },
+  { name: "DJTufe", role: "Owner", demos: 0, signed: 0, avg: "0%" },
 ];
 
 const reviews = [
-  { who: "Mara Stone", decision: "Accepted demo", date: "Jul 08, 2026", comment: "Nova Vale has a complete world. Move to final call with legal." },
-  { who: "Keon Ellis", decision: "Requested changes", date: "Jul 07, 2026", comment: "Hook is strong. Need a cleaner second verse and less crowded mix." },
-  { who: "Lena Cross", decision: "Under review", date: "Jul 06, 2026", comment: "Artist metrics moved 32% week over week. Keep listening panel open." },
-  { who: "Dante Vale", decision: "Rejected demo", date: "Jul 04, 2026", comment: "Good voice, but the record does not fit the current signing lane." }
-];
+  
 
 let state = {
   route: "dashboard",
